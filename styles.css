@@ -1802,8 +1802,8 @@ main .quote-entry-name {
 }
 
 .footer-watermark-row {
-  margin-top: 18px;
-  padding-top: 10px;
+  margin-top: 16px;
+  padding-top: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1812,10 +1812,10 @@ main .quote-entry-name {
 }
 
 .footer-watermark-svg {
-  width: 54px;
-  height: 54px;
+  width: 60px;
+  height: 60px;
   color: #FFFFFF;
-  opacity: 0.055;
+  opacity: 0.075;
 }
 
 .back-to-top-btn {
