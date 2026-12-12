@@ -1,0 +1,678 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Materiais de Construção Jaru | Loja de Materiais de Construção em Jaru/RO</title>
+  <meta name="description" content="Materiais de Construção Jaru — Loja tradicional de materiais de construção em Jaru/RO desde 1998. Da fundação ao acabamento, entrega, retirada, acessibilidade e orçamento no WhatsApp (69) 3521-2166." />
+  <meta name="theme-color" content="#14181F" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-font-scale="1">
+
+  <!-- Cabeçalho Principal com Navegação por Páginas & Acessibilidade -->
+  <header class="site-header" data-sig-o="3">
+    <div class="container header-row">
+      <a href="#inicio" class="brand-link" data-nav="inicio" aria-label="Materiais de Construção Jaru - Início">
+        <div class="brand-badge" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 21h18"/>
+            <path d="M5 21V7l7-4 7 4v14"/>
+            <path d="M9 21v-6h6v6"/>
+          </svg>
+        </div>
+        <div class="brand-text-group">
+          <span class="brand-name">Materiais de Construção <span>Jaru</span></span>
+          <span class="brand-sub">Desde 1998 em Jaru/RO</span>
+        </div>
+      </a>
+
+      <nav class="page-tabs" aria-label="Páginas do site">
+        <button type="button" class="page-tab-btn active" data-nav="inicio">Início</button>
+        <button type="button" class="page-tab-btn" data-nav="catalogo-orcamento">Catálogo e Orçamento</button>
+        <button type="button" class="page-tab-btn" data-nav="historia">Nossa História</button>
+      </nav>
+
+      <div class="header-right-actions">
+        <button
+          type="button"
+          class="a11y-trigger-btn"
+          id="a11yOpenBtn"
+          aria-haspopup="dialog"
+          aria-expanded="false"
+          aria-controls="a11yBackdrop"
+          aria-label="Acessibilidade e tamanho da fonte"
+          title="Acessibilidade e tamanho da fonte"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="5" r="1.5"/>
+            <path d="M5 9h14"/>
+            <path d="M12 9v12"/>
+            <path d="M8.5 14.5L12 12l3.5 2.5"/>
+          </svg>
+          <span class="a11y-trigger-label" id="a11yHeaderBadge">Aa</span>
+        </button>
+
+        <button type="button" class="quote-shortcut-btn" data-nav="catalogo-orcamento" aria-label="Abrir lista de orçamento">
+          <span>Orçamento</span>
+          <span class="quote-count-pill" id="headerBadgeCount">0</span>
+        </button>
+
+        <a href="https://wa.me/556935212166?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20Materiais%20de%20Constru%C3%A7%C3%A3o%20Jaru." target="_blank" rel="noopener noreferrer" class="btn btn-wa header-wa-action">
+          WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Barra de Abas no Celular -->
+    <div class="mobile-tabs-bar" aria-label="Navegação mobile">
+      <button type="button" class="mobile-tab-btn active" data-nav="inicio">Início</button>
+      <button type="button" class="mobile-tab-btn" data-nav="catalogo-orcamento">Catálogo e Orçamento</button>
+      <button type="button" class="mobile-tab-btn" data-nav="historia">Nossa História</button>
+    </div>
+  </header>
+
+  <!-- Painel de Acessibilidade: Tamanho da Fonte, Prévia e Ativação -->
+  <div class="a11y-backdrop" id="a11yBackdrop" role="dialog" aria-modal="true" aria-labelledby="a11yModalTitle">
+    <div class="a11y-panel">
+      <div class="a11y-panel-head">
+        <div>
+          <h2 class="a11y-panel-title" id="a11yModalTitle">Leitura e Tamanho da Fonte</h2>
+          <p class="a11y-panel-sub">Escolha um nível de fonte, veja a prévia e aplique na leitura do site.</p>
+        </div>
+        <button type="button" class="a11y-close-btn" id="a11yCloseBtn" aria-label="Fechar painel de acessibilidade">✕</button>
+      </div>
+
+      <div class="a11y-options-grid" role="radiogroup" aria-label="Níveis de tamanho de fonte">
+        <button type="button" class="a11y-size-option selected" data-scale-choice="1" aria-pressed="true">
+          <span class="a11y-opt-name">Padrão</span>
+          <span class="a11y-opt-scale">100%</span>
+        </button>
+        <button type="button" class="a11y-size-option" data-scale-choice="1.15" aria-pressed="false">
+          <span class="a11y-opt-name">Grande</span>
+          <span class="a11y-opt-scale">115%</span>
+        </button>
+        <button type="button" class="a11y-size-option" data-scale-choice="1.3" aria-pressed="false">
+          <span class="a11y-opt-name">Extra Grande</span>
+          <span class="a11y-opt-scale">130%</span>
+        </button>
+      </div>
+
+      <div class="a11y-preview-box">
+        <span class="a11y-preview-label">Prévia de leitura</span>
+        <p class="a11y-preview-sample" id="a11yPreviewText">
+          Materiais de Construção Jaru — da fundação ao acabamento, atendimento próximo em Jaru/RO desde 1998.
+        </p>
+        <p class="a11y-preview-meta" id="a11yPreviewMeta">Selecionado: Padrão (100%)</p>
+      </div>
+
+      <div class="a11y-panel-actions">
+        <button type="button" class="btn btn-outline" id="a11yResetBtn">
+          Restaurar padrão
+        </button>
+        <button type="button" class="btn btn-primary" id="a11yApplyBtn">
+          Ativar tamanho escolhido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Aviso de Privacidade / Armazenamento Local -->
+  <div class="privacy-banner" id="privacyBanner" role="region" aria-label="Aviso de privacidade e armazenamento local">
+    <p>
+      <strong>Privacidade e Rascunho Local:</strong> usamos armazenamento local do navegador para salvar sua preferência de leitura e, quando permitido, o rascunho da sua lista de orçamento.
+    </p>
+    <div class="privacy-actions">
+      <button type="button" class="privacy-btn-decline" id="privacyDeclineBtn">Apenas essencial</button>
+      <button type="button" class="privacy-btn-accept" id="privacyAcceptBtn">Permitir rascunho</button>
+    </div>
+  </div>
+
+  <main data-sig-m="1">
+    <!-- PÁGINA 1: INÍCIO -->
+    <section class="page-view active" id="page-inicio" aria-label="Página Início">
+      <div class="home-hero">
+        <div class="container home-hero-grid">
+          <div>
+            <div class="eyebrow eyebrow-dark">Jaru/RO • Desde 25 de novembro de 1998</div>
+            <h1 class="home-h1">
+              Tudo para sua obra, <span>da fundação ao acabamento</span>.
+            </h1>
+            <p class="home-lead">
+              Casa tradicional de materiais de construção em Jaru/RO há mais de 28 anos. Atendimento direto no balcão e no WhatsApp, retirada ou entrega, acessibilidade e negociação justa para sua casa ou obra.
+            </p>
+
+            <div class="hero-btn-grid">
+              <a href="https://wa.me/556935212166?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20na%20Materiais%20de%20Constru%C3%A7%C3%A3o%20Jaru." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+                WhatsApp (69) 3521-2166
+              </a>
+              <a href="tel:+556935212166" class="btn btn-ghost-dark">
+                Ligar (69) 3521-2166
+              </a>
+              <button type="button" class="btn btn-primary" data-nav="catalogo-orcamento">
+                Montar Orçamento
+              </button>
+              <button type="button" class="btn btn-ghost-dark" data-nav="catalogo-orcamento">
+                Ver Catálogo
+              </button>
+            </div>
+          </div>
+
+          <aside class="status-summary-card" aria-label="Status e horários em Jaru/RO">
+            <div class="summary-header">
+              <h2>Horários em Jaru/RO</h2>
+              <span class="pill-open" id="homeStatusPill" aria-live="polite">
+                <span class="status-dot" id="homeStatusDot"></span>
+                <span id="homeStatusText">Aberta agora</span>
+              </span>
+            </div>
+            <p class="clock-caption" id="homeClockText">Fuso de Rondônia (UTC-4)</p>
+
+            <table class="mini-hours-table">
+              <tbody id="homeScheduleBody">
+                <tr data-day="1">
+                  <td>Segunda-feira</td>
+                  <td>07h00 às 18h00</td>
+                </tr>
+                <tr data-day="2">
+                  <td>Terça-feira</td>
+                  <td>07h00 às 18h00</td>
+                </tr>
+                <tr data-day="3">
+                  <td>Quarta-feira</td>
+                  <td>07h00 às 18h00</td>
+                </tr>
+                <tr data-day="4">
+                  <td>Quinta-feira</td>
+                  <td>07h00 às 18h00</td>
+                </tr>
+                <tr data-day="5">
+                  <td>Sexta-feira</td>
+                  <td>07h00 às 18h00</td>
+                </tr>
+                <tr data-day="6">
+                  <td>Sábado</td>
+                  <td>07h00 às 11h00</td>
+                </tr>
+                <tr data-day="0">
+                  <td>Domingo</td>
+                  <td>Fechado</td>
+                </tr>
+              </tbody>
+            </table>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Endereços -->
+      <div class="home-section">
+        <div class="container">
+          <div class="eyebrow">Endereços em Jaru/RO</div>
+          <h2 class="page-title">Loja Principal e Depósito</h2>
+          <p class="page-lead">Dois endereços na Rua Rio de Janeiro, Setor 03, para facilitar seu atendimento, retirada e entrega.</p>
+
+          <div class="home-cards-2" style="margin-top: 20px;">
+            <article class="surface-card">
+              <span class="card-kicker">Loja Principal (Matriz)</span>
+              <h3>Rua Rio de Janeiro, nº 2779</h3>
+              <p class="address-line break-any">Rua Rio de Janeiro, nº 2779 – Setor 03 (Liberdade), Jaru - RO, CEP 76890-000</p>
+              <p class="card-desc">Atendimento completo da fundação ao acabamento, balcão de vendas e orçamentos.</p>
+              <div class="card-actions-row">
+                <a href="https://www.google.com/maps/search/?api=1&query=Rua+Rio+de+Janeiro+2779+Setor+03+Jaru+RO+76890-000" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                  Google Maps — Loja
+                </a>
+                <button type="button" class="btn btn-outline" data-copy-address="Rua Rio de Janeiro, nº 2779 – Setor 03 (Liberdade), Jaru - RO, CEP 76890-000" data-addr-label="Loja Principal">
+                  Copiar endereço
+                </button>
+              </div>
+            </article>
+
+            <article class="surface-card">
+              <span class="card-kicker">Depósito / Logística (Desde 21/06/1999)</span>
+              <h3>Rua Rio de Janeiro, nº 2280</h3>
+              <p class="address-line break-any">Rua Rio de Janeiro, nº 2280 – Setor 03, Jaru - RO, CEP 76890-000</p>
+              <p class="card-desc">Apoio logístico na mesma via para armazenagem, retirada e entregas da obra.</p>
+              <div class="card-actions-row">
+                <a href="https://www.google.com/maps/search/?api=1&query=Rua+Rio+de+Janeiro+2280+Setor+03+Jaru+RO+76890-000" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                  Google Maps — Depósito
+                </a>
+                <button type="button" class="btn btn-outline" data-copy-address="Rua Rio de Janeiro, nº 2280 – Setor 03, Jaru - RO, CEP 76890-000" data-addr-label="Depósito">
+                  Copiar endereço
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formas de Pagamento & Acessibilidade -->
+      <div class="home-section" style="padding-top: 0;">
+        <div class="container">
+          <div class="home-cards-2">
+            <article class="surface-card">
+              <span class="card-kicker">Pagamentos e Negociação</span>
+              <h3>Facilidade para Sua Obra</h3>
+              <p class="card-desc">
+                Aceitamos cartões de crédito, débito, aproximação (NFC), dinheiro e Pix, com descontos negociáveis conforme o volume da compra ou etapa da obra.
+              </p>
+              <div class="payment-chip-list">
+                <span class="payment-chip">Pix</span>
+                <span class="payment-chip">Cartão de Crédito</span>
+                <span class="payment-chip">Cartão de Débito</span>
+                <span class="payment-chip">Aproximação (NFC)</span>
+                <span class="payment-chip">Dinheiro</span>
+              </div>
+            </article>
+
+            <article class="surface-card">
+              <span class="card-kicker">Acessibilidade e Logística</span>
+              <h3>Atendimento Inclusivo e Prático</h3>
+              <p class="card-desc">
+                Contamos com <strong>entrada acessível para cadeirantes</strong> e <strong>estacionamento acessível para cadeirantes</strong>, além de entrega (delivery) e retirada no local.
+              </p>
+              <div class="card-actions-row">
+                <button type="button" class="btn btn-outline" data-nav="historia">
+                  Conhecer Nossa História
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 2: CATÁLOGO E ORÇAMENTO (ORÇAMENTO ACIMA DO CATÁLOGO) -->
+    <section class="page-view" id="page-catalogo-orcamento" aria-label="Página Catálogo e Orçamento">
+      <div class="view-banner">
+        <div class="container">
+          <div class="eyebrow eyebrow-dark">Orçamento & Catálogo de Materiais</div>
+          <h1 class="page-title page-title-light">Montador de Orçamento e Catálogo</h1>
+          <p class="page-lead page-lead-light">
+            Monte sua lista de materiais primeiro ou consulte os setores e etapas da obra logo abaixo para adicionar itens com um clique.
+          </p>
+        </div>
+      </div>
+
+      <!-- 1) MONTADOR DE ORÇAMENTO POSICIONADO ACIMA DO CATÁLOGO -->
+      <div class="quote-builder-section" id="bloco-orcamento">
+        <div class="container">
+          <div class="eyebrow">Passo 1 • Sua Lista de Materiais</div>
+          <div class="quote-top-bar">
+            <div>
+              <h2 class="page-title">Montador de Lista de Orçamento</h2>
+              <p class="page-lead">Digite o material (com sugestões automáticas do catálogo), ajuste quantidades, copie a lista ou envie direto no WhatsApp (69) 3521-2166.</p>
+            </div>
+            <button type="button" class="restore-draft-btn" id="restoreDraftBtn">
+              Repetir último orçamento
+            </button>
+          </div>
+
+          <div class="quote-builder-grid">
+            <div class="surface-card">
+              <h3 style="margin-bottom: 4px;">Adicionar Item</h3>
+              <p class="card-desc">Digite o nome do material para ver sugestões ou pressione Ir/Enter.</p>
+
+              <form id="customQuoteForm" style="display: flex; flex-direction: column; gap: 12px;" novalidate>
+                <div class="field-col">
+                  <label for="customName">Nome do material *</label>
+                  <input
+                    type="text"
+                    id="customName"
+                    class="input-ctrl"
+                    placeholder="Ex: Cimento Portland, Brita, Fio, Torneira..."
+                    autocomplete="off"
+                    required
+                  />
+                  <div class="suggestions-dropdown" id="suggestionsDropdown" role="listbox" aria-label="Sugestões de materiais"></div>
+                  <div class="term-feedback-alert" id="termFeedbackAlert" role="alert"></div>
+                </div>
+
+                <div class="qty-unit-row">
+                  <div class="field-col">
+                    <label for="customQty">Quantidade *</label>
+                    <input type="number" id="customQty" class="input-ctrl" min="0.5" step="0.5" value="1" required />
+                  </div>
+                  <div class="field-col">
+                    <label for="customUnit">Unidade</label>
+                    <select id="customUnit" class="input-ctrl">
+                      <option value="un">un</option>
+                      <option value="sc">sc</option>
+                      <option value="m">m</option>
+                      <option value="m²">m²</option>
+                      <option value="m³">m³</option>
+                      <option value="cx">cx</option>
+                      <option value="kg">kg</option>
+                      <option value="lt">lt</option>
+                      <option value="br">br</option>
+                      <option value="rl">rl</option>
+                    </select>
+                  </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  + Adicionar à Lista
+                </button>
+
+                <div class="price-negotiation-note" role="note">
+                  <strong>Valores sob consulta e negociação por volume:</strong> os preços são confirmados no atendimento e há possibilidade de negociação conforme o volume da compra ou etapa da obra.
+                </div>
+              </form>
+            </div>
+
+            <div class="surface-card">
+              <div class="list-head">
+                <div>
+                  <h3 style="margin-bottom: 2px;">Lista (<span id="quoteListCount">0</span> itens)</h3>
+                  <span style="font-size: 0.78rem; color: var(--text-muted);">Use + e − para ajustar quantidades</span>
+                </div>
+                <button type="button" id="clearQuoteBtn" style="font-size: 0.8rem; font-weight: 700; color: var(--closed-color);">
+                  Limpar
+                </button>
+              </div>
+
+              <div class="quote-list-box" id="quoteListBox"></div>
+
+              <div class="quote-meta-grid">
+                <div class="field-col">
+                  <label for="clientNameField">Seu nome</label>
+                  <input type="text" id="clientNameField" class="input-ctrl" placeholder="Ex: Marcos Oliveira" />
+                </div>
+
+                <div class="field-col">
+                  <label for="workTypeField">Tipo de obra</label>
+                  <select id="workTypeField" class="input-ctrl">
+                    <option value="Casa / reforma">Casa / reforma</option>
+                    <option value="Fundação / estrutura">Fundação / estrutura</option>
+                    <option value="Elétrica / hidráulica">Elétrica / hidráulica</option>
+                    <option value="Acabamento / pintura">Acabamento / pintura</option>
+                    <option value="Reposição rápida">Reposição rápida</option>
+                  </select>
+                </div>
+
+                <div class="field-col full-w">
+                  <label for="deliveryOptionField">Retirada ou entrega</label>
+                  <select id="deliveryOptionField" class="input-ctrl">
+                    <option value="Entrega (delivery em Jaru)">Entrega (delivery em Jaru)</option>
+                    <option value="Retirada na Loja (Rua Rio de Janeiro, 2779)">Retirada na Loja (Rua Rio de Janeiro, 2779)</option>
+                    <option value="Retirada no Depósito (Rua Rio de Janeiro, 2280)">Retirada no Depósito (Rua Rio de Janeiro, 2280)</option>
+                  </select>
+                </div>
+
+                <div class="field-col full-w">
+                  <label for="notesField">Observações (bairro, obra, volume)</label>
+                  <input type="text" id="notesField" class="input-ctrl" placeholder="Ex: Entrega no Setor 03, consultar condições para o volume..." />
+                </div>
+              </div>
+
+              <div class="quote-submit-actions">
+                <button type="button" id="copyListBtn" class="btn btn-outline">
+                  Copiar lista
+                </button>
+                <button type="button" id="sendWhatsappBtn" class="btn btn-wa">
+                  Enviar no WhatsApp (69) 3521-2166
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2) CATÁLOGO POR ETAPAS E CATEGORIAS ABAIXO DO MONTADOR -->
+      <div class="catalog-block" id="bloco-catalogo">
+        <div class="container">
+          <div class="eyebrow">Passo 2 • Catálogo por Etapa da Obra e Categoria</div>
+          <h2 class="page-title">Materiais por Etapa e Categoria</h2>
+          <p class="page-lead">
+            Escolha uma etapa da obra ou categoria abaixo e clique em qualquer item para incluir diretamente na sua lista de orçamento.
+          </p>
+
+          <div class="stage-shortcuts" id="stageShortcuts" role="group" aria-label="Atalhos por etapa da obra">
+            <button type="button" class="stage-btn active" data-stage="all">Todas as etapas</button>
+            <button type="button" class="stage-btn" data-stage="fundacao-estrutura">Fundação e Estrutura</button>
+            <button type="button" class="stage-btn" data-stage="instalacoes">Instalações (Elétrica e Hidráulica)</button>
+            <button type="button" class="stage-btn" data-stage="acabamento-pintura">Acabamento e Pintura</button>
+            <button type="button" class="stage-btn" data-stage="ferragens-madeiras">Ferragens, Madeiras e Complementos</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+            <input
+              type="search"
+              id="catalogSearch"
+              class="search-field"
+              placeholder="Buscar material (ex: cimento, brita, fio, disjuntor, tinta, piso, porta)..."
+              aria-label="Buscar material no catálogo"
+            />
+            <button type="button" id="clearCatalogSearch" class="clear-q-btn" aria-label="Limpar busca">✕</button>
+          </div>
+
+          <div class="cat-pills" id="catPills" role="tablist" aria-label="Categorias de materiais">
+            <button type="button" class="cat-pill active" data-cat="all">Todas as 7 Categorias</button>
+            <button type="button" class="cat-pill" data-cat="basicos">1. Básicos, Fundação e Estrutura</button>
+            <button type="button" class="cat-pill" data-cat="ferragens">2. Ferragens e Ferramentas</button>
+            <button type="button" class="cat-pill" data-cat="eletrica">3. Elétrica e Iluminação</button>
+            <button type="button" class="cat-pill" data-cat="hidraulica">4. Hidráulica, Saneamento e Água</button>
+            <button type="button" class="cat-pill" data-cat="revestimentos">5. Revestimentos, Louças e Acabamentos</button>
+            <button type="button" class="cat-pill" data-cat="tintas">6. Tintas, Vernizes e Preparação</button>
+            <button type="button" class="cat-pill" data-cat="madeiras">7. Madeiras, Esquadrias e Complementos</button>
+          </div>
+
+          <div class="cat-cards-grid" id="catCardsGrid"></div>
+
+          <div class="empty-search-box" id="emptySearchBox">
+            <p style="font-weight: 700; margin-bottom: 6px;">Nenhum item encontrado com esse filtro.</p>
+            <p style="font-size: 0.88rem; color: var(--text-secondary);">
+              Use o campo "Nome do material" no montador acima para pesquisar sugestões ou digitar o item.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PÁGINA 3: NOSSA HISTÓRIA -->
+    <section class="page-view" id="page-historia" aria-label="Página Nossa História">
+      <div class="view-banner">
+        <div class="container">
+          <div class="eyebrow eyebrow-dark">Tradição em Jaru/RO Desde 1998</div>
+          <h1 class="page-title page-title-light">Nossa História, Cultura e Valores</h1>
+          <p class="page-lead page-lead-light">
+            Mais de 28 anos de presença contínua em Jaru, com conversa franca de balcão e compromisso com cada obra.
+          </p>
+        </div>
+      </div>
+
+      <div class="story-section">
+        <div class="container">
+          <div class="story-top-grid">
+            <div>
+              <blockquote class="essence-box">
+                “Estar presente em cada etapa do que as pessoas erguem — da primeira pá de terra na fundação até o último detalhe que deixa a casa com a cara da família.”
+              </blockquote>
+
+              <div class="story-text">
+                <p>
+                  A <strong>Materiais de Construção Jaru</strong> (Materiais para Construção Jaru Ltda., CNPJ 02.861.388/0001-40) é uma casa tradicional de Jaru/RO fundada em <strong>25 de novembro de 1998</strong>, com depósito ativo na mesma Rua Rio de Janeiro desde <strong>21 de junho de 1999</strong>.
+                </p>
+                <p>
+                  Nosso jeito de trabalhar é próximo, franco, pé no chão e resolutivo — unindo a confiança de um parceiro de longa data à clareza de quem ajuda a resolver rápido no balcão, na retirada ou na entrega, com negociação justa conforme o volume da compra ou da obra.
+                </p>
+                <p>
+                  Não mantemos perfis comerciais oficiais no Instagram ou Facebook: todo o atendimento digital, consulta de estoque, envio de fotos e orçamentos é concentrado no WhatsApp <strong>(69) 3521-2166</strong>, com participação ativa em iniciativas do comércio local junto à <strong>ACIJ</strong> e <strong>CDL</strong>.
+                </p>
+              </div>
+            </div>
+
+            <aside class="surface-card" aria-label="Marcos históricos e públicos">
+              <h3>Marcos e Representação</h3>
+              <div class="milestone-list">
+                <div class="milestone-item">
+                  <strong>25/11/1998 e 21/06/1999</strong>
+                  <p>Fundação em Jaru/RO e início das operações do depósito na Rua Rio de Janeiro, nº 2280 – Setor 03.</p>
+                </div>
+                <div class="milestone-item">
+                  <strong>Quem constrói ou reforma a própria casa</strong>
+                  <p>Segurança de comprar em um lugar conhecido, tirar dúvidas, comparar opções e ver o sonho sair do papel.</p>
+                </div>
+                <div class="milestone-item">
+                  <strong>Profissionais da obra</strong>
+                  <p>Parceiro de rotina para pedreiros, eletricistas, encanadores, pintores e empreiteiros na reposição rápida e montagem de lista para a obra não andar parada.</p>
+                </div>
+                <div class="milestone-item">
+                  <strong>Jaru/RO</strong>
+                  <p>Parte da memória comercial da cidade e apoio ao desenvolvimento urbano e residencial.</p>
+                </div>
+              </div>
+            </aside>
+          </div>
+
+          <div class="pmv-list">
+            <article class="surface-card">
+              <span class="card-kicker">Propósito</span>
+              <h3>Facilitar Cada Etapa</h3>
+              <p class="card-desc" style="margin-bottom: 0;">
+                Facilitar o ato de construir, reformar e cuidar do próprio espaço com materiais confiáveis, atendimento humano e suporte próximo em Jaru.
+              </p>
+            </article>
+
+            <article class="surface-card">
+              <span class="card-kicker">Missão</span>
+              <h3>Variedade e Agilidade</h3>
+              <p class="card-desc" style="margin-bottom: 0;">
+                Oferecer variedade de materiais de construção, ferragens, elétrica, hidráulica, acabamentos e itens complementares com atendimento ágil, negociação justa e logística organizada entre loja e depósito.
+              </p>
+            </article>
+
+            <article class="surface-card">
+              <span class="card-kicker">Visão</span>
+              <h3>Referência com Calor Humano</h3>
+              <p class="card-desc" style="margin-bottom: 0;">
+                Manter-se como referência de confiança e tradição em Jaru, evoluindo no atendimento e na praticidade sem perder o calor humano e a proximidade com a comunidade.
+              </p>
+            </article>
+          </div>
+
+          <div class="values-4-grid">
+            <article class="surface-card">
+              <span class="card-kicker">Valor 01</span>
+              <h3>Tradição e credibilidade</h3>
+              <p class="card-desc" style="margin-bottom: 0;">Palavra cumprida e história construída no longo prazo.</p>
+            </article>
+            <article class="surface-card">
+              <span class="card-kicker">Valor 02</span>
+              <h3>Proximidade e respeito</h3>
+              <p class="card-desc" style="margin-bottom: 0;">Tratar cada cliente — do mestre de obras ao morador fazendo um pequeno reparo — com atenção e clareza.</p>
+            </article>
+            <article class="surface-card">
+              <span class="card-kicker">Valor 03</span>
+              <h3>Praticidade e solução</h3>
+              <p class="card-desc" style="margin-bottom: 0;">Ajudar a resolver rápido, seja na escolha certa no balcão, na retirada ou na entrega.</p>
+            </article>
+            <article class="surface-card">
+              <span class="card-kicker">Valor 04</span>
+              <h3>Compromisso com a cidade</h3>
+              <p class="card-desc" style="margin-bottom: 0;">Crescer junto com Jaru e valorizar o comércio local.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé Institucional -->
+  <footer class="site-footer" data-sig-t="2">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">Materiais de Construção Jaru</div>
+          <p>Loja tradicional de materiais de construção em Jaru/RO desde 1998.</p>
+          <p style="margin-top: 8px; font-size: 0.78rem;">
+            <strong>Razão Social:</strong> Materiais para Construção Jaru Ltda.<br />
+            <strong>CNPJ:</strong> 02.861.388/0001-40
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Endereços em Jaru/RO</h4>
+          <ul>
+            <li class="break-any"><strong>Loja Principal:</strong> Rua Rio de Janeiro, nº 2779 – Setor 03 (Liberdade), CEP 76890-000</li>
+            <li class="break-any"><strong>Depósito:</strong> Rua Rio de Janeiro, nº 2280 – Setor 03, CEP 76890-000</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Atendimento</h4>
+          <ul>
+            <li><a href="https://wa.me/556935212166" target="_blank" rel="noopener noreferrer">WhatsApp: (69) 3521-2166</a></li>
+            <li><a href="tel:+556935212166">Telefone: (69) 3521-2166</a></li>
+            <li>Seg a Sex: 07h às 18h • Sáb: 07h às 11h • Dom: Fechado</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearSpan">2026</span> Materiais para Construção Jaru Ltda.</span>
+        <span>Jaru • Rondônia</span>
+      </div>
+
+      <div class="footer-watermark-row" aria-hidden="true">
+        <svg class="footer-watermark-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+          <g fill="currentColor">
+            <!-- Contorno hexagonal com abertura/ponto no topo direito e abertura no canto inferior esquerdo -->
+            <path d="M 200 50 L 304 108.5 C 314 114.2 320 124.6 320 136 L 320 156 L 298 156 L 298 138 C 298 132.5 294.8 127.4 290 124.7 L 200 74 L 102 129 C 97.2 131.7 94 136.8 94 142.3 L 94 218 L 72 230 L 72 136 C 72 124.6 78 114.2 88 108.5 Z" />
+            <circle cx="309" cy="175" r="12" />
+            <path d="M 320 202 L 320 264 C 320 275.4 314 285.8 304 291.5 L 200 350 L 96 291.5 C 86 285.8 80 275.4 80 264 L 80 258 L 102 246 L 102 257.7 C 102 263.2 105.2 268.3 110 271 L 200 321.7 L 290 271 C 294.8 268.3 298 263.2 298 257.7 L 298 202 Z" />
+
+            <!-- Três pequenos traços paralelos no canto inferior esquerdo -->
+            <rect x="44" y="256" width="54" height="14" rx="7" transform="rotate(-29 71 263)" />
+            <rect x="52" y="276" width="54" height="14" rx="7" transform="rotate(-29 79 283)" />
+            <rect x="60" y="296" width="54" height="14" rx="7" transform="rotate(-29 87 303)" />
+
+            <!-- Braço 1: sai próximo ao centro e curva para cima/direita -->
+            <path d="M 192 184 C 194 146 206 112 222 86 L 240 96 C 224 122 213 152 211 185 Z" />
+
+            <!-- Braço 2: sai próximo ao centro e curva para baixo/direita -->
+            <path d="M 214 198 C 246 204 276 226 300 268 L 281 279 C 260 242 235 223 209 218 Z" />
+
+            <!-- Braço 3: sai próximo ao centro e aponta para a região dos traços à esquerda -->
+            <path d="M 193 209 C 174 236 144 256 108 268 L 101 248 C 132 238 158 220 175 196 Z" />
+          </g>
+        </svg>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Discreto "Voltar ao topo" -->
+  <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="Voltar ao topo da página">
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"/>
+      <path d="M5 12l7-7 7 7"/>
+    </svg>
+    <span>Topo</span>
+  </button>
+
+  <!-- Botão Flutuante WhatsApp -->
+  <a
+    href="https://wa.me/556935212166?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20na%20Materiais%20de%20Constru%C3%A7%C3%A3o%20Jaru."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa-btn"
+    aria-label="Falar no WhatsApp (69) 3521-2166"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <div class="toast-msg" id="toastMsg" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
